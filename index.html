@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barão & Barbearia - Mais de 20 anos de tradição em cortes masculinos de alto padrão. Para homens que valorizam estilo e sofisticação.">
+    <meta name="keywords" content="barbearia, corte masculino, barba, Sorocaba, barbeiro, estilo masculino">
+    <meta name="author" content="Barão & Barbearia">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>Barão & Barbearia | Tradição e Estilo desde 2002</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="logo/logo.jpeg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <img src="logo/logo.jpeg" alt="Barão & Barbearia" class="preloader-logo">
+            <div class="preloader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="logo/logo.jpeg" alt="Barão & Barbearia">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">História</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                <li><a href="#equipe" class="nav-link">Equipe</a></li>
+                <li><a href="#contato" class="nav-cta">Agendar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <span class="badge-line"></span>
+                <span>Desde 2002</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 data-aos="fade-up" data-aos-delay="100">
+                A Arte da<br>
+                <span class="text-gold italic">Barbearia Clássica</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Mais de duas décadas dedicadas à excelência no cuidado masculino.<br>
+                Para homens que valorizam tradição, estilo e sofisticação.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                <a href="https://wa.me/5515974032191?text=Olá! Gostaria de agendar um horário na Barão %26 Barbearia." class="btn btn-primary" target="_blank" rel="noopener">
+                    <span class="btn-text">Agendar Horário</span>
+                    <span class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                    </span>
+                </a>
+                <a href="#sobre" class="btn btn-outline">
+                    <span class="btn-text">Nossa História</span>
+                    <span class="btn-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-count="20">0</span>
+                    <span class="stat-label">Anos de<br>Experiência</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="2002">0</span>
+                    <span class="stat-label">Ano de<br>Fundação</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Clientes<br>Satisfeitos</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper" data-aos="fade-right">
+                    <div class="about-image-frame">
+                        <img src="logo/logo.jpeg" alt="Eduardo Barão - Fundador">
+                        <div class="frame-corner frame-corner-tl"></div>
+                        <div class="frame-corner frame-corner-tr"></div>
+                        <div class="frame-corner frame-corner-bl"></div>
+                        <div class="frame-corner frame-corner-br"></div>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 15l-2 5l9-11h-7l2-5l-9 11h7z"/>
+                            </svg>
+                        </div>
+                        <div class="experience-text">
+                            <span class="experience-number">+20</span>
+                            <span class="experience-label">Anos de Dedicação</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Nossa História</span>
+                    <h2 class="section-title">
+                        Eduardo <span class="text-gold">Barão</span>
+                    </h2>
+                    <div class="title-underline"></div>
+                    <blockquote class="about-quote">
+                        "Barão é um apelido carinhoso dado pelo meu pai desde a infância. A profissão, herdei da minha mãe."
+                    </blockquote>
+                    <div class="about-text">
+                        <p>Em <strong>2002</strong>, aos 15 anos de idade, dei início à minha carreira de barbeiro. Uma jornada que começou cedo e que, desde então, nunca parou.</p>
+                        <p>Hoje, com empresa própria, atuo ininterruptamente na barbearia — na profissão que amo. <strong>Cada corte é uma expressão de dedicação, técnica e respeito</strong> pelo cliente que confia em nosso trabalho.</p>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <span>Tradição Familiar</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <span>Técnica Apurada</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <span>Atendimento Premium</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+        <div class="services-bg"></div>
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Nossos Serviços</span>
+                <h2 class="section-title">Experiências <span class="text-gold">Premium</span></h2>
+                <p class="section-desc">Cada serviço é executado com precisão artesanal, utilizando produtos de alta qualidade e técnicas refinadas ao longo de duas décadas.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 12L8 24M44 12l12 12M20 52L8 40M44 52l12-12"/>
+                            <circle cx="32" cy="32" r="12"/>
+                            <path d="M32 20v24M20 32h24"/>
+                        </svg>
+                    </div>
+                    <h3>Corte Masculino</h3>
+                    <p>Cortes clássicos e contemporâneos executados com precisão milimétrica e atenção aos detalhes.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M16 28c0-8 6-16 16-16s16 8 16 16"/>
+                            <path d="M12 40c0 8 8 12 20 12s20-4 20-12"/>
+                            <path d="M12 40c-2 0-4-2-4-4s2-4 4-4"/>
+                            <path d="M52 40c2 0 4-2 4-4s-2-4-4-4"/>
+                            <path d="M20 40v-8M32 42v-10M44 40v-8"/>
+                        </svg>
+                    </div>
+                    <h3>Barba</h3>
+                    <p>Modelagem artística e aparação com navalha, toalha quente e produtos premium importados.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-badge">Mais Popular</div>
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="32" cy="20" r="12"/>
+                            <path d="M16 52c0-8 7-14 16-14s16 6 16 14"/>
+                            <path d="M28 20l4 4 8-8"/>
+                        </svg>
+                    </div>
+                    <h3>Corte + Barba</h3>
+                    <p>A experiência completa: transformação total do visual com o combo mais requisitado da casa.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="32" cy="32" r="20"/>
+                            <path d="M32 12v8M32 44v8M12 32h8M44 32h8"/>
+                            <circle cx="32" cy="32" r="8"/>
+                        </svg>
+                    </div>
+                    <h3>Pigmentação</h3>
+                    <p>Técnica especializada para preencher falhas e uniformizar barba ou cabelo com resultado natural.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M16 24c8-8 24-8 32 0"/>
+                            <path d="M20 28c6-4 18-4 24 0"/>
+                            <circle cx="32" cy="40" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>Sobrancelha</h3>
+                    <p>Design personalizado e acabamento impecável para realçar a expressão e o olhar.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-number">06</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 16v32c0 4 4 8 12 8s12-4 12-8V16"/>
+                            <path d="M20 16c0-4 4-8 12-8s12 4 12 8"/>
+                            <path d="M20 32h24"/>
+                        </svg>
+                    </div>
+                    <h3>Relaxamento</h3>
+                    <p>Tratamento profissional para alisar e controlar fios rebeldes com durabilidade prolongada.</p>
+                    <div class="service-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentials Section -->
+    <section id="diferenciais" class="differentials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Por que nos escolher</span>
+                <h2 class="section-title">Nossos <span class="text-gold">Diferenciais</span></h2>
+            </div>
+            <div class="differentials-grid">
+                <div class="differential-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M24 4l6 12 14 2-10 10 2 14-12-6-12 6 2-14L4 18l14-2z"/>
+                        </svg>
+                    </div>
+                    <h3>Tradição & Experiência</h3>
+                    <p>Mais de 20 anos aperfeiçoando técnicas e construindo uma reputação de excelência.</p>
+                </div>
+                <div class="differential-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="24" cy="24" r="20"/>
+                            <path d="M24 14v10l8 4"/>
+                        </svg>
+                    </div>
+                    <h3>Pontualidade</h3>
+                    <p>Respeitamos seu tempo. Agendamentos organizados para atendimento sem espera.</p>
+                </div>
+                <div class="differential-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M24 4c-8 0-16 8-16 20s8 20 16 20 16-8 16-20S32 4 24 4z"/>
+                            <path d="M16 20c0-4 4-8 8-8s8 4 8 8"/>
+                            <circle cx="24" cy="28" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>Produtos Premium</h3>
+                    <p>Utilizamos apenas produtos de alta qualidade das melhores marcas do mercado.</p>
+                </div>
+                <div class="differential-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M24 4l4 8h8l-6 6 2 10-8-4-8 4 2-10-6-6h8z"/>
+                            <path d="M14 32l-6 12h32l-6-12"/>
+                        </svg>
+                    </div>
+                    <h3>Ambiente Exclusivo</h3>
+                    <p>Espaço projetado para proporcionar conforto e uma experiência diferenciada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipe" class="team">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Profissionais</span>
+                <h2 class="section-title">Nossa <span class="text-gold">Equipe</span></h2>
+                <p class="section-desc">Barbeiros dedicados e apaixonados pela arte de transformar o visual masculino.</p>
+            </div>
+            <div class="team-showcase">
+                <div class="team-card team-founder" data-aos="fade-up">
+                    <div class="team-image">
+                        <img src="logo/logo.jpeg" alt="Eduardo Barão">
+                        <div class="team-overlay">
+                            <span class="view-profile">Fundador</span>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <span class="team-role">Fundador & Master Barber</span>
+                        <h3>Eduardo Barão</h3>
+                        <p>+20 anos dedicados à arte da barbearia</p>
+                        <div class="team-social">
+                            <a href="https://wa.me/5515974032191" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image team-placeholder">
+                        <div class="placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <span class="team-role">Barbeiros Profissionais</span>
+                        <h3>Equipe Barão</h3>
+                        <p>Profissionais treinados e empenhados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <span class="cta-tag">Agende Agora</span>
+                <h2>Pronto para elevar<br><span class="text-gold">seu estilo?</span></h2>
+                <p>Entre em contato pelo WhatsApp e agende seu horário. Experiência premium aguarda você.</p>
+                <a href="https://wa.me/5515974032191?text=Olá! Gostaria de agendar um horário na Barão %26 Barbearia." class="btn btn-primary btn-large" target="_blank" rel="noopener">
+                    <span class="btn-text">Agendar pelo WhatsApp</span>
+                    <span class="btn-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-tag">Contato</span>
+                    <h2 class="section-title">Fale <span class="text-gold">Conosco</span></h2>
+                    <p class="contact-desc">Estamos prontos para atendê-lo. Entre em contato pelo WhatsApp para agendar seu horário ou tirar dúvidas.</p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/5515974032191" class="contact-method" target="_blank" rel="noopener">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div class="method-content">
+                                <span class="method-label">WhatsApp</span>
+                                <span class="method-value">+55 15 97403-2191</span>
+                            </div>
+                            <div class="method-arrow">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-hours">
+                        <h4>Horário de Funcionamento</h4>
+                        <p>Entre em contato para confirmar disponibilidade</p>
+                    </div>
+                </div>
+                <div class="contact-visual" data-aos="fade-left">
+                    <div class="visual-card">
+                        <img src="logo/logo.jpeg" alt="Barão & Barbearia">
+                        <div class="visual-overlay">
+                            <span>Barão & Barbearia</span>
+                            <p>Tradição & Estilo desde 2002</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="logo/logo.jpeg" alt="Barão & Barbearia" class="footer-logo">
+                        <p>Mais de 20 anos dedicados à arte da barbearia masculina. Tradição, estilo e sofisticação.</p>
+                    </div>
+                    <div class="footer-nav">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="#home">Início</a></li>
+                            <li><a href="#sobre">História</a></li>
+                            <li><a href="#servicos">Serviços</a></li>
+                            <li><a href="#equipe">Equipe</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-services">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li>Corte Masculino</li>
+                            <li>Barba</li>
+                            <li>Corte + Barba</li>
+                            <li>Pigmentação</li>
+                            <li>Sobrancelha</li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contato</h4>
+                        <a href="https://wa.me/5515974032191" class="footer-whatsapp" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            <span>+55 15 97403-2191</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Barão & Barbearia. Todos os direitos reservados.</p>
+                    <p class="made-by">Made by <a href="https://stairsdigital.com" target="_blank" rel="noopener">stairsdigital.com</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5515974032191?text=Olá! Gostaria de agendar um horário na Barão %26 Barbearia." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contato WhatsApp">
+        <div class="whatsapp-pulse"></div>
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
